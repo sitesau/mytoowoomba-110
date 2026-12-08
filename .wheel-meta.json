@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1142,
+  "structure": "umbrella",
+  "slug": "mytoowoomba-110",
+  "project": "business-directory-toowoomba-seasonal-timing-7f2a4190986c82e2b1",
+  "parent_t1_ref": "mytoowoomba-154",
+  "node_role": "feeder",
+  "money_target": "mytoowoomba.com.au",
+  "primary_kw": "business directory toowoomba seasonal timing",
+  "intended_url": "https://sitesau.github.io/mytoowoomba-110/",
+  "tier": "T2",
+  "writeback_nonce": "d5f3dba3aa159587",
+  "links": [
+    {
+      "target_url": "https://aumedia.neocities.org/business-directory-toowoomba-diy-vs-professional-849c3f68e52115/",
+      "anchor": "Business Directory Toowoomba Diy vs Professional: 2026 Guide",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "topical"
+    }
+  ]
+}
